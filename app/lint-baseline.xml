@@ -157,7 +157,7 @@
 
     <issue
         id="GradleDependency"
-        message="A newer version of androidx.compose:compose-bom than 2024.08.00 is available: 2026.11.01"
+        message="A newer version of androidx.compose:compose-bom than 2024.08.00 is available: 2026.12.00"
         errorLine1="compose = &quot;2024.08.00&quot;"
         errorLine2="          ~~~~~~~~~~~~">
         <location
@@ -168,7 +168,7 @@
 
     <issue
         id="GradleDependency"
-        message="A newer version of androidx.compose:compose-bom than 2024.08.00 is available: 2026.11.01"
+        message="A newer version of androidx.compose:compose-bom than 2024.08.00 is available: 2026.12.00"
         errorLine1="compose = &quot;2024.08.00&quot;"
         errorLine2="          ~~~~~~~~~~~~">
         <location
@@ -179,7 +179,7 @@
 
     <issue
         id="GradleDependency"
-        message="A newer version of androidx.compose:compose-bom than 2024.08.00 is available: 2026.11.01"
+        message="A newer version of androidx.compose:compose-bom than 2024.08.00 is available: 2026.12.00"
         errorLine1="compose = &quot;2024.08.00&quot;"
         errorLine2="          ~~~~~~~~~~~~">
         <location
