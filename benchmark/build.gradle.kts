@@ -8,7 +8,7 @@ android {
     compileSdk = 34
 
     defaultConfig {
-        minSdk = 26
+        minSdk = 23
         // Macrobenchmark tests run in the :app process; target the app package.
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }

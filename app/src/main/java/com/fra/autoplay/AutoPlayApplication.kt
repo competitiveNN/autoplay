@@ -1,6 +1,7 @@
 package com.fra.autoplay
 
 import android.app.Application
+import android.os.Build
 import androidx.work.Configuration
 import androidx.work.ExistingPeriodicWorkPolicy
 import androidx.work.PeriodicWorkRequest
@@ -20,7 +21,7 @@ class AutoPlayApplication : Application(), Configuration.Provider {
         // the user is unlocked, when credential-encrypted SharedPreferences
         // are unavailable. Defer prefs-dependent init until unlock.
         val userManager = getSystemService(android.os.UserManager::class.java)
-        if (userManager != null && !userManager.isUserUnlocked) return
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.N && userManager != null && !userManager.isUserUnlocked) return
         PreferencesHelper.migrateIfNeeded(this)
         initCrashlyticsIfOptedIn()
         initDiagnosticsIfOptedIn()

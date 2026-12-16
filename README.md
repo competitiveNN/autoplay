@@ -39,7 +39,7 @@ AutoPlay is an Android app that automatically resumes media playback when headph
 
 ## Requirements
 
-- Android 8.0 (API 26) minimum
+- Android 6.0 (API 23) minimum
 - Android 11+ supported (target SDK 34)
 - `FOREGROUND_SERVICE_MEDIA_PLAYBACK` permission (Android 11+)
 
